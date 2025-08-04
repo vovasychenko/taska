@@ -1,0 +1,295 @@
+<form
+  class="steps contact_form"
+  method="post"
+  accept-charset="UTF-8"
+  enctype="multipart/form-data"
+  novalidate=""
+>
+  <input name="offer_no" type="hidden" value="" />
+  <input name="url" type="hidden" value="https://medikout.com/" />
+  <input name="gclid" type="hidden" value="" />
+  <ul id="progressbar">
+    <li class="active" data-i18n="step_1"></li>
+    <li data-i18n="step_2"></li>
+    <li data-i18n="step_3"></li>
+    <li data-i18n="step_4"></li>
+  </ul>
+  <fieldset>
+    <h2 class="fs-title" data-i18n="h2_2"></h2>
+    <div class="cc-selector">
+      <div class="col-xs-6">
+        <input
+          class="erkek hideradio"
+          id="erkek"
+          type="radio"
+          name="cinsiyet"
+          data-rule-required="true"
+          data-msg-required="Select gender"
+          required=""
+          value="Male"
+        />
+        <span class="error1" style="display: none"><i
+            class="error-log fa fa-exclamation-triangle"
+          ></i></span>
+        <label class="drinkcard-cc erkek" for="erkek"></label>
+      </div>
+      <div class="col-xs-6">
+        <input
+          class="kadin hideradio"
+          id="kadin"
+          type="radio"
+          name="cinsiyet"
+          value="Female"
+        />
+        <label class="drinkcard-cc kadin" for="kadin"></label>
+      </div>
+    </div>
+    <div class="spacer"></div>
+    <h2 class="fs-title" data-i18n="h2_3"></h2>
+    <div class="form-item field hs-form-field">
+      <select name="yas">
+        <option selected="" value="18-25">18-25</option>
+        <option value="26-35">26-35</option>
+        <option value="36-45">36-45</option>
+        <option value="46-65">46-65</option>
+        <option value="65+">65+</option>
+      </select>
+      <span class="error1" style="display: none"><i
+          class="error-log fa fa-exclamation-triangle"
+        ></i></span>
+    </div>
+    <input
+      type="button"
+      data-page="1"
+      name="next"
+      class="next action-button"
+      data-i18n-value="input_value_3"
+    />
+  </fieldset>
+  <fieldset>
+    <h2 class="fs-title" data-i18n="h2_4"></h2>
+    <div class="cc-selector">
+      <div class="col-xs-6">
+        <input
+          class="hideradio"
+          type="radio"
+          id="aile_evet"
+          name="aile"
+          data-rule-required="true"
+          data-msg-required="Select Option"
+          value="Yes"
+        />
+        <span class="error1" style="display: none"><i
+            class="error-log fa fa-exclamation-triangle"
+          ></i></span>
+        <label
+          class="drinkcard-cc text"
+          for="aile_evet"
+          data-i18n="label_1"
+        ></label>
+      </div>
+      <div class="col-xs-6">
+        <input
+          class="hideradio"
+          type="radio"
+          id="aile_hayir"
+          name="aile"
+          value="No"
+        />
+        <label
+          class="drinkcard-cc text"
+          for="aile_hayir"
+          data-i18n="label_2"
+        ></label>
+      </div>
+    </div>
+    <div class="spacer"></div>
+    <h2 class="fs-title" data-i18n="h2_5"></h2>
+    <div class="spacer"></div>
+    <div class="form-item field hs-form-field">
+      <select name="dokulmeyil">
+        <option selected="" value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10+">10+</option>
+      </select>
+      <span class="error1" style="display: none"><i
+          class="error-log fa fa-exclamation-triangle"
+        ></i></span>
+    </div>
+    <input
+      type="button"
+      data-page="3"
+      name="previous"
+      class="previous action-button"
+      data-i18n-value="input_value_6"
+    />
+    <input
+      type="button"
+      data-page="1"
+      name="next"
+      class="next action-button"
+      data-i18n-value="input_value_3"
+    />
+  </fieldset>
+  <fieldset>
+    <h2 class="fs-title" data-i18n="h2_6"></h2>
+    <div class="cc-selector sactip">
+      <div class="row">
+        <div class="col-xs-4">
+          <input
+            class="hideradio"
+            id="t1"
+            type="radio"
+            name="dokulme"
+            data-rule-required="true"
+            data-msg-required="Select Option"
+            value="1"
+          />
+          <span class="error1" style="display: none"><i
+              class="error-log fa fa-exclamation-triangle"
+            ></i></span>
+          <label class="drinkcard-cc t1" for="t1"></label>
+        </div>
+        <div class="col-xs-4">
+          <input
+            class="hideradio"
+            id="t2"
+            type="radio"
+            name="dokulme"
+            value="3A"
+          />
+          <label class="drinkcard-cc t2" for="t2"></label>
+        </div>
+        <div class="col-xs-4">
+          <input
+            class="hideradio"
+            id="t3"
+            type="radio"
+            name="dokulme"
+            value="4"
+          />
+          <label class="drinkcard-cc t3" for="t3"></label>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-xs-4">
+          <input
+            class="hideradio"
+            id="t4"
+            type="radio"
+            name="dokulme"
+            value="5"
+          />
+          <label class="drinkcard-cc t4" for="t4"></label>
+        </div>
+        <div class="col-xs-4">
+          <input
+            class="hideradio"
+            id="t5"
+            type="radio"
+            name="dokulme"
+            value="2"
+          />
+          <label class="drinkcard-cc t5" for="t5"></label>
+        </div>
+        <div class="col-xs-4">
+          <input
+            class="hideradio"
+            id="t6"
+            type="radio"
+            name="dokulme"
+            value="6"
+          />
+          <label class="drinkcard-cc t6" for="t6"></label>
+        </div>
+      </div>
+    </div>
+    <input
+      type="button"
+      data-page="3"
+      name="previous"
+      class="previous action-button"
+      data-i18n-value="input_value_6"
+    />
+    <input
+      type="button"
+      data-page="3"
+      name="next"
+      class="next action-button"
+      data-i18n-value="input_value_3"
+    />
+  </fieldset>
+  <fieldset>
+    <div class="spacer"></div>
+    <h2 class="fs-title" data-i18n="h2_7"></h2>
+    <div class="spacer"></div>
+    <input name="offer_no" type="hidden" value="" />
+    <input name="url" type="hidden" value="https://medikout.com/" />
+    <input name="gclid" type="hidden" value="" />
+    <ul>
+      <li class="form-row">
+        <i class="icon-user-o"></i>
+        <input
+          class="form-text adsoyad"
+          data-rule-required="true"
+          data-msg-required="Your name"
+          autocomplete="off"
+          name="name"
+          required=""
+          type="text"
+          data-i18n-placeholder="input_placeholder_1"
+        />
+        <span class="error1" style="display: none"><i
+            class="error-log fa fa-exclamation-triangle"
+          ></i></span>
+      </li>
+      <li class="form-row">
+        <i class="icon-phone"></i>
+        <input
+          class="form-text telefon"
+          id="phone"
+          autocomplete="off"
+          data-i18n-placeholder="input_placeholder_2"
+          name="phone"
+          required=""
+          type="text"
+        />
+        <div class="error_Msg phmessage">
+          <span><i class="icon-info"></i></span>
+          <span data-i18n="error_3"></span>
+        </div>
+      </li>
+      <li class="form-row">
+        <i class="icon-location"></i>
+        <input
+          id="country"
+          class="form-text"
+          data-i18n-placeholder="input_placeholder_3"
+          name="country"
+          type="text"
+          disabled
+        />
+      </li>
+    </ul>
+    <input
+      type="button"
+      data-page="3"
+      name="previous"
+      class="previous action-button"
+      data-i18n-value="input_value_6"
+    />
+    <input
+      type="submit"
+      data-page="3"
+      class="action-button post-button"
+      data-i18n-value="input_value_17"
+    />
+  </fieldset>
+</form>

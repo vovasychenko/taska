@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  {{> head}}
+</head>
+
+<body>
+  {{> layout formPartial=formPartial }}
+
+  {{> scripts }}
+
+    <link
+      rel="stylesheet"
+      href="./css/home.css"
+      as="style"
+      onload="this.rel='stylesheet'"
+    />
+    <script type="text/javascript" defer="" src="./js/home/form-submit.js"></script>
+</body>
+
+</html>
